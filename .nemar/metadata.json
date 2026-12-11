@@ -1,0 +1,125 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "He, S.": {
+      "orcid": "0000-0002-5269-1902",
+      "affiliations": [
+        {
+          "name": "MRC Brain Network Dynamics Unit",
+          "identifier": "https://ror.org/01tfjyv98",
+          "scheme": "ROR"
+        },
+        {
+          "name": "University of Oxford",
+          "identifier": "https://ror.org/052gg0110",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Brown, P.": {
+      "orcid": "0000-0002-5201-3044",
+      "affiliations": [
+        {
+          "name": "MRC Brain Network Dynamics Unit",
+          "identifier": "https://ror.org/01tfjyv98",
+          "scheme": "ROR"
+        },
+        {
+          "name": "University of Oxford",
+          "identifier": "https://ror.org/052gg0110",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Tan, H.": {
+      "orcid": "0000-0001-8038-3029",
+      "affiliations": [
+        {
+          "name": "MRC Brain Network Dynamics Unit",
+          "identifier": "https://ror.org/01tfjyv98",
+          "scheme": "ROR"
+        },
+        {
+          "name": "University of Oxford",
+          "identifier": "https://ror.org/052gg0110",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.60964/bndu-4jde-7j28",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7554/eLife.60979",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001476",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001476",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "LFPs and EEGs from patients with Parkinson’s disease during neurofeedback training",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "7.41 GB (175 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Local field potentials (LFPs) from the subthalamic nucleus and scalp EEG recorded from 12 patients with Parkinson's disease who had externalised deep brain stimulation leads, during subthalamic beta-targeted neurofeedback training. The dataset contains the authors' processed, epoched signals (bipolar-referenced LFPs, EEG, EMG, accelerometer and force channels) for calibration, neurofeedback and pinch tasks. It is a BIDS conversion of the MRC BNDU Data Sharing Platform release.",
+  "methods_description": "Monopolar STN LFPs were re-referenced to bipolar pairs of neighbouring contacts. EEG and LFP were band-pass filtered at 0.5-100 Hz with a 49-50 Hz band-stop filter, force was low-pass filtered at 20 Hz, and EMG and accelerometer signals were high-pass filtered at 0.5 Hz. All signals were sampled at 2048 Hz and epoched into trials (80 trials per file for the neurofeedback and pinch tasks).",
+  "keywords": [
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "local field potentials"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "beta oscillations"
+    }
+  ],
+  "source_hash": "23c74fab03d30ac54dc1068363d05b1bea4db1805345b3ab6c1d62173d6b373c"
+}
