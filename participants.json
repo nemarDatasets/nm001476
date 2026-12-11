@@ -1,0 +1,8 @@
+{
+  "release_id": {
+    "Description": "Patient number in the release file names (consistent with Table 1 of He et al. 2020)"
+  },
+  "diagnosis": {
+    "Description": "Parkinson's disease, externalised STN DBS leads (He et al. 2020)"
+  }
+}

@@ -1,0 +1,5 @@
+onset	duration	trial_type	trial	release_time	sample
+0.0	30.016113	calibration_segment	1	n/a	0
+30.016113	30.00293	calibration_segment	2	n/a	61473
+60.019043	30.01709	calibration_segment	3	n/a	122919
+90.036133	29.998047	calibration_segment	4	n/a	184394

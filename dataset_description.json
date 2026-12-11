@@ -1,0 +1,37 @@
+{
+  "Name": "LFPs and EEGs from patients with Parkinson’s disease during neurofeedback training",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "He, S.",
+    "Brown, P.",
+    "Tan, H."
+  ],
+  "HowToAcknowledge": "Cite He S, Brown P, Tan H. LFPs and EEGs from patients with Parkinson's disease during neurofeedback training. University of Oxford, 2024. doi:10.60964/bndu-4jde-7j28; and He S et al. Subthalamic beta-targeted neurofeedback speeds up movement initiation but increases tremor in Parkinsonian patients. eLife 2020;9:e60979.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.60964/bndu-4jde-7j28",
+    "https://doi.org/10.7554/eLife.60979"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mrc.ox.ac.uk/data-set/lfps-and-eegs-patients-parkinsons-disease-during-neurofeedback-training",
+      "DOI": "10.60964/bndu-4jde-7j28",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' processing",
+      "Description": "Bipolar re-referencing; band-pass 0.5-100 Hz, band-stop 49-50 Hz (EEG/LFP); force low-pass 20 Hz; EMG/accelerometer high-pass 0.5 Hz; epoching into trials (release Description.txt)."
+    },
+    {
+      "Name": "kmrc1022_conv_mrc.py",
+      "Description": "Trials concatenated per file into BrainVision float32 runs; original .mat files kept in sourcedata/. Code in code/."
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Local ethics committees (University of Oxford / MRC Brain Network Dynamics Unit participating centers); written informed consent in accordance with the Declaration of Helsinki (He et al. 2020, eLife, doi:10.7554/eLife.60979, PMC7695453)."
+  ]
+}

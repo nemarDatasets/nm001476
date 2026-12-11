@@ -1,0 +1,24 @@
+{
+  "TaskName": "pinch",
+  "TaskDescription": "cued pinch motor task epochs, time zero = go-cue (release 'Pinch'; 40 training + 40 no-training trials per file)",
+  "Instructions": "Training trials: keep the basketball floating at the top of the screen (suppress STN beta bursts); no-training trials: watch the ball and get ready for the go-cue (release Description.txt)",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "BandPass": {
+      "Description": "EEG and LFP: zero-phase 8th-order Butterworth band-pass 0.5-100 Hz and band-stop 49-50 Hz; force low-pass 20 Hz; accelerometer and EMG high-pass 0.5 Hz (release Description.txt)"
+    }
+  },
+  "iEEGReference": "bipolar between neighbouring DBS contacts (release Description.txt)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "bilateral subthalamic nucleus DBS leads, externalised (He et al. 2020)",
+  "DBSChannelCount": 30,
+  "EEGChannelCount": 8,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 8,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "RecordingDuration": 480.0,
+  "RecordingType": "epoched",
+  "EpochLength": 6.0
+}
