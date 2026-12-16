@@ -33,5 +33,6 @@
   "Version": "1.0.0",
   "EthicsApprovals": [
     "Local ethics committees (University of Oxford / MRC Brain Network Dynamics Unit participating centers); written informed consent in accordance with the Declaration of Helsinki (He et al. 2020, eLife, doi:10.7554/eLife.60979, PMC7695453)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001476"
 }
